@@ -1,0 +1,6 @@
+import fs from 'node:fs';import vm from 'node:vm';import assert from 'node:assert/strict';
+const b=new URL('.',import.meta.url).pathname,h=fs.readFileSync(b+'/ui-state-review.html','utf8'),s=vm.createContext({});vm.runInContext(h.match(/<script id="state-model">([\s\S]*?)<\/script>/)[1],s);
+const run=x=>vm.runInContext(x,s);let checks=0;function test(x){assert(run(x),x);checks++}
+test('itemState(initialState(),"trail")==="Locked"');test('applyState(initialState(),"equip:trail").equipped==="basic"');test('applyState(initialState(),"grant").equipped==="basic"');test('applyState(applyState(initialState(),"grant"),"grant").owned.length===2');test('applyState(applyState(initialState(),"grant"),"equip:trail").equipped==="trail"');test('itemState(applyState(applyState(initialState(),"grant"),"equip:trail"),"basic")==="Owned · ready to equip"');test('applyState(applyState(initialState(),"grant"),"reset").owned.length===1');test('csvCell(\'a,"b"\')===\'"a,""b"""\'');
+assert(h.includes('role="status"'));assert(h.includes('https://uploadforsoftware.com/game-ui-ux-design-services/'));assert(!h.includes('fetch('));
+console.log({passed:checks,scope:'Synthetic state model only; no game or browser acceptance'});
