@@ -34,3 +34,7 @@ For the full buyer guide and examples, see [Upload For Software's game developme
 This is an operational template, not a contract, legal advice, a fixed price list, or a promise that every section applies to every game. Commercial, privacy, platform, licensing, security, and legal terms should be reviewed by qualified specialists for the specific project.
 
 Maintained by [Upload For Software](https://uploadforsoftware.com/).
+
+## Asset variation requests
+
+[Open the asset variation worksheet](https://memomedo2018.github.io/game-development-brief-checklist/asset-variation-request.html) to name the base and variation, declare changed and preserved files, detect exact-name scope conflicts and download a request. It checks declarations only; visual results remain NOT_TESTED.
