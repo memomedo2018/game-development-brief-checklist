@@ -1,0 +1,4 @@
+question,revision,selected_area,evidence_kind,declared_observation,status,limit
+"Can one workshop purchase charge twice?",fictional-r7,WorkshopPurchase entry,source_read,"Two entry paths found",REVIEWED_SOURCE_ONLY,"Scene connections and runtime not established"
+"Which control reaches which entry?",fictional-r7,Workshop receiving scene,scene_inspection,"One control connected to one entry",SCENE_SAMPLE_ONLY,"Alternate scene outside sample"
+"What happens under repeated input?",fictional-r7,Repeated purchase action,player_build,"No result recorded",NOT_OBSERVED,"No player-build execution performed"
