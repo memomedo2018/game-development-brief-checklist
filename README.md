@@ -38,3 +38,7 @@ Maintained by [Upload For Software](https://uploadforsoftware.com/).
 ## Asset variation requests
 
 [Open the asset variation worksheet](https://memomedo2018.github.io/game-development-brief-checklist/asset-variation-request.html) to name the base and variation, declare changed and preserved files, detect exact-name scope conflicts and download a request. It checks declarations only; visual results remain NOT_TESTED.
+
+## Review-sample coverage map
+
+[Read the review-sample map](https://memomedo2018.github.io/game-development-brief-checklist/review-sample-map.html). A fictional three-row CSV separates source reading, scene inspection and unobserved player-build behavior. No whole-project pass is inferred from a file count.
