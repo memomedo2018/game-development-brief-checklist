@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A new confirmation screen changes more than one screen</title><meta name="description" content="A copyable game-interface change card connects a requested confirmation dialog to entry, cancel, confirm and return routes, with blank observations."><style>body{margin:0;background:#f6f4ee;color:#182d32;font:18px/1.65 system-ui,sans-serif}main{max-width:900px;margin:auto;padding:48px 24px 80px}h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.13}h2{margin-top:2.2em;line-height:1.25}a{color:#075c68;text-underline-offset:3px}.tag{font-size:.85rem;letter-spacing:.08em;text-transform:uppercase}.table{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:1rem}td,th{padding:14px;border:1px solid #b5c5c6;text-align:left;vertical-align:top}th{background:#e3ece9}.card{padding:22px;border:2px solid #6c9693;border-radius:12px;background:white}code{overflow-wrap:anywhere}li{margin:.5em 0}:focus-visible{outline:3px solid #b74e00;outline-offset:4px}</style></head><body><main>
+<p class="tag">Game interface review resource · Upload For Software</p>
+<h1>A new confirmation screen changes more than one screen.</h1>
+<p>A request to add “Are you sure?” to a game's exit button sounds like a single-screen change. It also creates new routes: opening the dialog, cancelling it, confirming departure and returning after an interruption. This card helps a team name those routes before treating the change as complete.</p>
+<p>The example below is fictional. It is a planning aid, not a Unity test, a device review or evidence that an interface is accessible to every player. Download the blank worksheet and record observations only after someone follows the route in an identified build.</p>
+<h2>Start with the behaviour you want to preserve</h2>
+<p>Imagine a local game with an active round, a pause menu and a title screen. The current pause-menu Exit action returns directly to the title screen. The requested change inserts a confirmation dialog before that departure. The owner wants Cancel to return to the same paused round, without resuming play or replacing progress.</p>
+<p>That statement still leaves decisions open. Does confirming Exit discard the round? Does the game's Back input cancel the dialog or perform a different action? What happens if the application is interrupted while the dialog is open? These questions belong to the change request; the programmer should not have to infer the product promise from the drawing.</p>
+<div class="card"><h2>Copyable request card</h2><ul>
+<li><strong>Change:</strong> add confirmation between pause-menu Exit and departure to the title screen.</li>
+<li><strong>Baseline:</strong> name the current build, pause-menu route and observed Exit behaviour.</li>
+<li><strong>Candidate:</strong> identify the build and interface revision containing the dialog.</li>
+<li><strong>Preserve:</strong> cancelling leaves the round paused with the same agreed progress.</li>
+<li><strong>Decide:</strong> confirm outcome, Back behaviour and interruption-return policy.</li>
+<li><strong>Review owner:</strong> name who decides behaviour and who records implementation observations.</li>
+<li><strong>Evidence:</strong> attach a route, starting state, input and actual result; do not pre-fill a pass.</li>
+</ul></div>
+<h2>Map the routes before choosing the review sample</h2>
+<div class="table"><table><thead><tr><th>Route</th><th>Decision or expectation</th><th>Observation</th></tr></thead><tbody>
+<tr><td>Paused round → Exit</td><td>Open confirmation; keep the round paused.</td><td>Not recorded</td></tr>
+<tr><td>Dialog → Cancel</td><td>Return to pause menu with the agreed round state preserved.</td><td>Not recorded</td></tr>
+<tr><td>Dialog → Confirm</td><td>Owner must define departure and progress treatment.</td><td>Not recorded</td></tr>
+<tr><td>Dialog → Back input</td><td>Owner must define cancel, ignore or another explicit outcome.</td><td>Not recorded</td></tr>
+<tr><td>Dialog → application interruption → return</td><td>Owner must define the return screen and whether play remains paused.</td><td>Not recorded</td></tr>
+<tr><td>Cancel → Exit again</td><td>Open one usable dialog; inspect stale selection or duplicated overlays.</td><td>Not recorded</td></tr>
+</tbody></table></div>
+<p>“Not recorded” is intentional. A completed drawing does not supply the observation for these routes. If Confirm's meaning is unresolved, mark the product decision pending rather than recording a software failure against an invented expectation.</p>
+<p><a href="ui-change-impact.csv" download>Download the blank route-review CSV</a>. It contains the six routes, proposed expectations or unresolved decisions, and empty build, reviewer, observation and evidence fields. There is no upload form or data submission.</p>
+<h2>Separate a path check from wider coverage</h2>
+<p>Review the agreed input methods and device layouts separately. A touch demonstration does not establish keyboard focus order, controller navigation, screen-reader behaviour or every safe-area layout. Name included checks and omitted conditions. This worksheet supplies neither accessibility certification nor a universal device matrix.</p>
+<p>Likewise, the confirmation dialog cannot prove the game's saving policy. If departure or interruption must preserve progress, identify the relevant save contract and review it in the actual build. Keep a correct dialog layout separate from a correct state transition.</p>
+<h2>Close the request with evidence and a decision</h2>
+<p>For each reviewed route, record the candidate build, starting round, input, observed screen and relevant progress state. Keep a short capture or evidence reference where useful. Record a mismatch against a defined expectation; leave unresolved behaviour with its named owner. A reviewer can then accept, request a correction or defer a decision without confusing those outcomes.</p>
+<p>Use this card alongside the team's screen inventory and implementation scope. The <a href="https://uploadforsoftware.com/game-ui-ux-design-services/">game UI/UX implementation scope</a> explains how screens, states and return paths fit into a commissioned game. The worksheet remains a small review aid: it does not automatically approve the interface or replace build evidence.</p>
+</main></body></html>
