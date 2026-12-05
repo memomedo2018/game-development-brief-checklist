@@ -42,3 +42,7 @@ Maintained by [Upload For Software](https://uploadforsoftware.com/).
 ## Review-sample coverage map
 
 [Read the review-sample map](https://memomedo2018.github.io/game-development-brief-checklist/review-sample-map.html). A fictional three-row CSV separates source reading, scene inspection and unobserved player-build behavior. No whole-project pass is inferred from a file count.
+
+## UI change impact
+
+[Use the UI change-impact card](https://memomedo2018.github.io/game-development-brief-checklist/ui-change-impact.html) to identify entry, cancel, confirm, Back and interruption-return paths before reviewing a new confirmation dialog. The downloadable CSV keeps observations blank and product decisions explicit.
