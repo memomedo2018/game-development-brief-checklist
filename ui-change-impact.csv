@@ -1,0 +1,7 @@
+route_id,route,expected_or_pending_decision,baseline_build,candidate_build,reviewer,observed,evidence,decision
+paused_exit,Paused round → Exit,Open one confirmation and keep round paused,,,,,,
+cancel,Dialog → Cancel,Return to pause menu; preserve agreed round state,,,,,,
+confirm,Dialog → Confirm,PENDING_PRODUCT_DECISION: departure and progress,,,,,,
+back,Dialog → Back input,PENDING_PRODUCT_DECISION: Back outcome,,,,,,
+interrupt_return,Dialog → interruption → return,PENDING_PRODUCT_DECISION: return state,,,,,,
+open_again,Cancel → Exit again,One usable dialog; inspect stale selection/overlays,,,,,,
